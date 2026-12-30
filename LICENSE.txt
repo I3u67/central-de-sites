@@ -34,7 +34,7 @@ previstas nas licenças dos componentes de terceiros.
 
 4. Conta e Premium
 
-O modo Visitante permite usar o aplicativo sem cadastro. A conta gratuita
+O modo gratuito permite usar o aplicativo sem cadastro. Ao se cadastrar, a conta gratuita
 libera recursos adicionais. Ambos os modos permitem gerenciar até dois sites
 locais na versão 3.0. Esta licença não contrata uma assinatura nem gera
 cobrança. O acesso Premium depende de contratação separada ou de cortesia
